@@ -1,0 +1,4 @@
+setup,seconds
+CPU fp32,0.186
+GPU fp32,0.0085
+GPU fp16,0.0030
